@@ -1,0 +1,22 @@
+import random
+
+def generate_random_sentence():
+    subjects = ["I", "You", "He", "She", "They"]
+    verbs = ["run", "jump", "play", "sleep", "eat"]
+    adverbs = ["quickly", "slowly", "happily", "sadly", "loudly"]
+    objects = ["apple", "ball", "cat", "dog", "book"]
+
+    sentence = random.choice(subjects) + " " + random.choice(verbs) + " " + random.choice(adverbs) + " with " + random.choice(objects) + "."
+
+    return sentence
+
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
+print(generate_random_sentence())
